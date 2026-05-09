@@ -1,0 +1,9 @@
+[package]
+name = "sw-target-core"
+version = "0.1.0"
+edition = "2024"
+description = "Compiler-target description: ABI, calling convention, register classes, type widths"
+license = "MIT"
+
+[dependencies]
+sw-isa-core = { path = "../sw-isa-core" }
